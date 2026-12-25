@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.19.0"
+  version: "5.20.0"
 
 recipe:
   name: cryptominisat-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/msoos/cryptominisat/archive/refs/tags/release/v${{ version }}.tar.gz
-  sha256: 9e12f90a18bfd883a5c574b015f0706f3af448b5847ad4f41aa2f70f101d26bd
+  sha256: 545d93be557b3e4712fb2a2a0cf5ccba40d64421de7b2c1ea41f34efe26a7fc9
 
 build:
   number: 0
